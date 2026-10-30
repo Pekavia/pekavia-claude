@@ -1,0 +1,23 @@
+{
+  "name": "pekavia",
+  "displayName": "Pekavia",
+  "version": "1.0.0",
+  "description": "Keep a small business's strategic plan current from Claude: objectives, projects, tasks, indicators and measurements in Pekavia, read and updated through the Pekavia connector, with every change marked for confirmation.",
+  "author": {
+    "name": "Technologies Pekavia inc.",
+    "email": "soutien@pekavia.com",
+    "url": "https://pekavia.com"
+  },
+  "homepage": "https://pekavia.com",
+  "privacyPolicyUrl": "https://app.pekavia.com/privacy-policy",
+  "repository": "https://github.com/Pekavia/pekavia-claude",
+  "license": "MIT",
+  "keywords": [
+    "strategic plan",
+    "objectives",
+    "projects",
+    "tasks",
+    "kpi",
+    "plan stratégique"
+  ]
+}
