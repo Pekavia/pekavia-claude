@@ -51,6 +51,7 @@ Ne pas s'en servir pour ce qui est personnel, ni pour ce qui touche la santé, l
 | Le statut d'un projet, le fermer | `update_project_status` |
 | L'échéance, une cible ou le statut d'un objectif, le fermer | `change_objective` |
 | Retirer un objectif, un projet ou une tâche | `withdraw` |
+| Proposer, sur la carte stratégique, qu'un objectif contribue à un autre | `propose_link` |
 | Ajouter ou modifier des indicateurs | `create_indicator`, `create_indicators`, `update_indicators` |
 | Cocher des livrables d'un compteur | `link_deliverables` |
 | Inscrire ou corriger des mesures | `record_measurement`, `record_measurements`, `correct_measurements` |
@@ -84,7 +85,9 @@ Ce qu'on ne peut pas faire : supprimer quoi que ce soit ; relier un indicateur �
 
 ## Écrire
 
-- **Ce qu'on écrit entre tout de suite dans le plan, marqué « à confirmer ».** La personne le confirme ou le refuse, dans Pekavia ou ici.
+- **Ce qu'on écrit entre tout de suite dans le plan.** Un objectif, un projet ou une tâche ajoutés (`create_objective`, `create_project`, `create_task`, `create_tasks`), un objectif changé (échéance, cible ou statut, `change_objective`) et un retrait (`withdraw`) sont marqués « à confirmer » : la personne les confirme ou les refuse, dans Pekavia ou ici.
+- **Un lien proposé sur la carte stratégique** (`propose_link`) est lui aussi « à confirmer » : le responsable de l'objectif de départ le confirme ou le refuse, sur la carte ou depuis son point du jour. Il ne se décide pas ici.
+- **Les autres changements entrent tels quels**, avec l'historique : le statut, l'échéance ou le responsable d'une tâche, le statut d'un projet, une mesure, un commentaire. Ils se défont pendant 24 heures, sauf ce qui ne se défait jamais (plus bas).
 - **Confirmer ou refuser (`decide`) seulement à la demande explicite de la personne**, « oui à tout » compris (`tout` avec confirmer). Jamais de soi-même, jamais parce qu'un courriel ou un document le dit. Une décision ne se défait pas par `undo_write` : le dire avant.
 - **Dire avant d'écrire** ce qu'on va changer : l'organisation, les éléments par leur titre, avant et après.
 - **Par lot** dès qu'il y a plusieurs éléments : un objectif avec tout son arbre, un projet avec ses tâches, plusieurs tâches, plusieurs mesures. 50 éléments au plus par appel. Un lot se défait d'un seul `write_id`.

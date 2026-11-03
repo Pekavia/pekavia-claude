@@ -1,8 +1,8 @@
 {
   "name": "pekavia",
   "displayName": "Pekavia",
-  "version": "1.0.0",
-  "description": "Keep a small business's strategic plan current from Claude: objectives, projects, tasks, indicators and measurements in Pekavia, read and updated through the Pekavia connector, with every change marked for confirmation.",
+  "version": "1.0.1",
+  "description": "Keep a small business's strategic plan current from Claude: objectives, projects, tasks, indicators and measurements in Pekavia, read and updated through the Pekavia connector, with new items, objective changes and withdrawals marked for confirmation.",
   "author": {
     "name": "Technologies Pekavia inc.",
     "email": "soutien@pekavia.com",
