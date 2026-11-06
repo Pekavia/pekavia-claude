@@ -41,7 +41,7 @@ Do not use it for personal matters, or for anything about a person's health, wor
 | The decision log | `list_decisions` |
 | The history of an indicator | `get_indicator_history` |
 | The person's tasks | `list_my_tasks` |
-| The latest board report | `get_board_report` |
+| The latest generated plan ("Generate the current plan") | `get_board_report` |
 | What is marked "to confirm" (last 14 days) | `list_to_confirm` |
 | Confirm or decline what is "to confirm" | `decide` (only when the person explicitly asks) |
 | An objective with its indicators, projects and tasks, in one call | `create_objective` |
@@ -80,7 +80,7 @@ What cannot be done: delete anything; link an indicator to QuickBooks (a person 
 - **No objective without a measure.** If the person names a figure, set an effect indicator with its target and the known value. Otherwise, the completion of its projects (mode `projets`, with no entry and no target).
 - **An effect indicator** follows a figure from the world that does not move when a task is finished (sales, margin, customers, lead times). **An effort indicator** counts the work delivered. A deliverables counter is always effort. Set `plus_bas_est_mieux` when the goal is to bring the figure down.
 - **A task's statuses** are the codes `A_FAIRE` (to do), `EN_COURS` (in progress), `BLOQUEE` (blocked) and `FAITE` (done).
-- **Invent nothing**: no deadline, no owner, no target, no measure. Set them only when they have been said. An owner is designated by a member's email address.
+- **Invent nothing**: no deadline, no owner, no target, no measure. Set them only when they have been said. An owner is designated by a member's email address or name; a name several members share is never guessed: ask which one.
 - **Meeting minutes never create an objective.** They update tasks, at most they create some.
 
 ## Write
@@ -129,7 +129,7 @@ What cannot be done: delete anything; link an indicator to QuickBooks (a person 
 
 **The weekly review.** `get_changes_since` over seven days, then what is late, what falls due within seven days, what is urgent, what is waiting for a confirmation, and the health of the objectives: five lines, each item with its link.
 
-**Preparing a board meeting.** `get_board_report`, then the health of the objectives and their effect indicators, and the recent decisions (`list_decisions`); point out an objective with no effect indicator. The dated plan document is generated in Pekavia ("Generate the current plan"): give the step from the guide.
+**Preparing a board meeting.** `get_board_report` (the latest generated plan), then the health of the objectives and their effect indicators, and the recent decisions (`list_decisions`); point out an objective with no effect indicator. The dated plan document is generated in Pekavia ("Generate the current plan"): give the step from the guide.
 
 **"How do I … in Pekavia?"** `read_guide` with no parameter for the table of contents, then the useful sections. Answer with the guide and its link. Never guess a menu, a button or a setting; if the guide does not say, say so.
 
