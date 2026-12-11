@@ -2,7 +2,7 @@
 
 *English below.*
 
-Pekavia tient le plan stratégique d'une PME : objectifs, projets, tâches, indicateurs et mesures. Ce plugin branche Claude sur votre compte Pekavia et lui apprend à s'en servir : lire où en est le plan, le mettre à jour après une rencontre, faire entrer un plan écrit ailleurs, préparer un conseil d'administration.
+Pekavia tient le plan stratégique d'une PME : objectifs, projets, tâches, mesures et leurs valeurs. Ce plugin branche Claude sur votre compte Pekavia et lui apprend à s'en servir : lire où en est le plan, le mettre à jour après une rencontre, faire entrer un plan écrit ailleurs, préparer un conseil d'administration.
 
 ## Ce que contient le plugin
 
@@ -37,7 +37,7 @@ Pekavia tient le plan stratégique d'une PME : objectifs, projets, tâches, indi
 
 # Pekavia for Claude
 
-Pekavia keeps a small business's strategic plan: objectives, projects, tasks, indicators and measurements. This plugin connects Claude to your Pekavia account and teaches it how to use it: see where the plan stands, update it after a meeting, bring in a plan written elsewhere, prepare a board meeting.
+Pekavia keeps a small business's strategic plan: objectives, projects, tasks, measures and their values. This plugin connects Claude to your Pekavia account and teaches it how to use it: see where the plan stands, update it after a meeting, bring in a plan written elsewhere, prepare a board meeting.
 
 ## What the plugin contains
 
